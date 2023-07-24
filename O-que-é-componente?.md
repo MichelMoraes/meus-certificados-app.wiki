@@ -8,7 +8,7 @@ Segundo a documentação do Angular, o componente é o principal bloco de constr
 Para configurar um componente, no arquivo TS é passado o decorador @Component, importado da lib ‘@angular/core’. Esse decorador é um método que recebe um objeto com os metadados como parâmetro. É criado um seletor, que será usado como tag HTML em outro template, o template passando o caminho do arquivo HTML, mas pode ser passado inline, e o arquivo de folha de estilo ou, assim como o template, passado inline.
 
 
-import { Component } from '@angular/core';
+`import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-root',
@@ -17,4 +17,4 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
   title = 'sobre-componente';
-}
+}`
